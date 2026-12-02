@@ -1,6 +1,6 @@
 cask "clipflow" do
-  version "0.4.1"
-  sha256 "13ffe49a54ff2654f0cc1e4731f2a2410cf3e6219d6a6f3e8881191de2f6995c"
+  version "0.5.0"
+  sha256 "45e68eee17f969297e4ea25a7096349dc39eb7b2e6bb31e4f30b427037dad90d"
 
   url "https://github.com/Alexgmatosc/ClipFlow/releases/download/v#{version}/ClipFlow.zip"
   name "ClipFlow"
