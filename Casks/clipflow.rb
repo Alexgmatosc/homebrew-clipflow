@@ -1,10 +1,10 @@
 cask "clipflow" do
-  version "0.5.0"
-  sha256 "45e68eee17f969297e4ea25a7096349dc39eb7b2e6bb31e4f30b427037dad90d"
+  version "0.6.0"
+  sha256 "3474e58824d08e125acfdbb2505e109aff215b897bda66f636ebbb2e5480f1fc"
 
   url "https://github.com/Alexgmatosc/ClipFlow/releases/download/v#{version}/ClipFlow.zip"
   name "ClipFlow"
-  desc "Gestor nativo de historial de portapapeles para macOS"
+  desc "Native macOS clipboard history manager"
   homepage "https://github.com/Alexgmatosc/ClipFlow"
 
   depends_on macos: :sonoma
@@ -16,13 +16,13 @@ cask "clipflow" do
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/ClipFlow.app"],
                    sudo: false
     system_command "/usr/bin/tccutil",
-                   args: ["reset", "Accessibility", "com.clipflow.app"],
+                   args: ["reset", "Accessibility", "dev.alexmatos.clipflow"],
                    sudo: false,
                    must_succeed: false
   end
 
   zap trash: [
     "~/Library/Application Support/ClipFlow",
-    "~/Library/Preferences/com.clipflow.app.plist",
+    "~/Library/Preferences/dev.alexmatos.clipflow.plist",
   ]
 end
